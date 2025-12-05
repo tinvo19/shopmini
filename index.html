@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Nhà Tín - Thời Trang Năng Động</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>
+            <img src="images/logoshop.jpg" alt="Logo Shop Nhà Tín" class="shop-logo">
+            Shop Nhà Tín
+        </h1>
+        
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Tìm kiếm sản phẩm...">
+            <button id="search-button">🔍</button> 
+        </div>
+
+        <div class="cart-icon">
+            🛒 Giỏ hàng (<span id="cart-count">0</span>)
+        </div>
+    </header>
+
+    <main>
+        
+        <div class="sort-controls">
+            <label for="sort-select">Sắp xếp theo:</label>
+            <select id="sort-select">
+                <option value="default">Mặc định</option>
+                <option value="price-asc">Giá: Thấp đến Cao</option>
+                <option value="price-desc">Giá: Cao đến Thấp</option>
+                <option value="name-asc">Tên: A - Z</option>
+            </select>
+        </div>
+        
+        <section id="product-list">
+            <h2>Sản Phẩm Nổi Bật</h2>
+            </section>
+        
+    </main>
+
+    <footer>
+        <div class="contact-info">
+            <p><strong>Thông tin Liên hệ:</strong></p>
+            <p>📞 Điện thoại: 0965500230 (Hỗ trợ 24/7)</p>
+            <p>📧 Email: voductin19112005@gmail.com</p>
+            <p>&copy; 2025 Shop Nhà Tín. Bảo lưu mọi quyền.</p>
+        </div>
+    </footer>
+
+    <aside id="cart-container" class="cart-modal">
+        <div class="modal-content">
+            <h2>Giỏ Hàng</h2>
+            <button id="close-cart-btn" class="close-btn">X</button> 
+            
+            <div id="cart-items">
+                <p id="empty-cart-message">Giỏ hàng trống.</p>
+            </div>
+            
+            <div class="cart-summary">
+                <strong>Tổng cộng:</strong> <span id="cart-total">0₫</span>
+                <button id="checkout-btn" class="checkout-btn">Thanh Toán Ngay</button>
+            </div>
+
+            <div class="checkout-form-container">
+                <h3>Thông Tin Giao Hàng</h3>
+                <form id="checkout-form">
+                    <input type="text" id="checkout-name" placeholder="Họ tên người nhận *" required>
+                    <input type="tel" id="checkout-phone" placeholder="Số điện thoại *" required>
+                    <input type="text" id="checkout-address" placeholder="Địa chỉ giao hàng *" required>
+                </form>
+            </div>
+        </div>
+    </aside>
+
+    <div id="product-detail-modal" class="detail-modal">
+        <div id="detail-content" class="detail-content">
+            <button id="close-detail-btn" class="close-btn">X</button>
+            <div id="detail-container">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
